@@ -1,6 +1,6 @@
 # Batch request: E6 source ablations on Kaggle T4
 
-**E6-0 and E6-1 have run (26 Dec 2026); no later batch has.** After the pilot, a dilution control arm was added (ruling R-M4-18; [frozen.md](frozen.md), amendment of 26 Dec 2026): it needs a new version of the dataset (E6-0b) and runs in E6-2. Each batch below needs the owner's own written yes, with its expected session-hours and its ceiling, and is logged in [../BUDGET.md](../BUDGET.md) before anything is pushed. Cost in money: $0 (Kaggle's free T4 × 2).
+**E6-0 and E6-1 (26 Dec 2026), E6-0b and E6-2 (27–28 Dec 2026) have run; no later batch has.** After the pilot, a dilution control arm was added (ruling R-M4-18; [frozen.md](frozen.md), amendment of 26 Dec 2026): it needs a new version of the dataset (E6-0b) and runs in E6-2. Each batch below needs the owner's own written yes, with its expected session-hours and its ceiling, and is logged in [../BUDGET.md](../BUDGET.md) before anything is pushed. Cost in money: $0 (Kaggle's free T4 × 2).
 
 ## Setup of the hours
 
@@ -53,9 +53,9 @@ If the pool build marks an arm `supply_limited` it has no mix: take it out of `A
 - [x] The control's pool is built (`arm_pools --arm E6-control-fineweb2`, then `--summary`): `arms/E6-control-fineweb2.yaml` and `results/pools.json` are committed; B0's and the 14 arms' entries are unchanged ([NOTES.md](NOTES.md)).
 - [x] [frozen.md](frozen.md) is amended.
 - [x] The E6-2 dry run below passes.
-- [ ] The amendment is posted on issue #7.
+- [x] The amendment is posted on issue #7 (https://github.com/daharalabs/bharat-data-atlas/issues/7#issuecomment-8101336751, 26 Dec 2026 UTC).
 - [x] The pin is moved: `e6_session.py` pins `8d67ce17e24f17b2a819d80a6b53c68ead85a387`, the merge of PR #66 (the control arm); the release check passes (`BDA_RELEASE=1`, 27 Dec 2026).
-- [ ] E6-0b, with the owner's written yes.
+- [x] E6-0b, with the owner's written yes.
 
 ### E6-2 dry run with the control (26 December 2026)
 
@@ -201,8 +201,8 @@ It must print `155 packs of E6-0 unchanged, 12 new`.
 
 Checklist:
 
-- [ ] The owner's written yes for E6-0b; `df -h` shows at least 15 GiB free.
-- [ ] The staged `README.md` read once (the 12 `control-fineweb2` shards are FineWeb-2, ODC-By-1.0).
+- [x] The owner's written yes for E6-0b; `df -h` shows at least 15 GiB free.
+- [x] The staged `README.md` read once (the 12 `control-fineweb2` shards are FineWeb-2, ODC-By-1.0).
 
 ## A session (E6-1 to E6-4)
 
