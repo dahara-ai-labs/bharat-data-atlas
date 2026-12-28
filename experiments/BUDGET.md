@@ -11,6 +11,7 @@ Kaggle GPU session-hours by week, and Modal spend. A batch is logged here with i
 | 1 (23–29 Dec 2026) | E6-1 | pilot: `E6-sangraha-verified`, seeds 1234 and 1235, and B0's curve points; 1 session, pinned at `a19688b88f5f776b6e42118838a43171fee8164c` | T4 × 2 | 2.5 `estimate` | 3.0 | 2.22 `measured` (`session_report.json` `elapsed_h`; the Kaggle quota page was not read) | yes, 26 Dec 2026 (owner's written yes in chat) | $0 |
 | 1 (23–29 Dec 2026) | E6-0b | new version of the private dataset `bda-e6-shards` with the control's 12 packs (672 files, 586 MB) | none | 0 | 0 | | yes, 27 Dec 2026 (owner's written yes in chat) | $0 |
 | 1 (23–29 Dec 2026) | E6-2 | the dilution control and the other six Indic-web arms, seeds 1234 and 1235: 14 runs in 7 sessions, pinned at `8d67ce17e24f17b2a819d80a6b53c68ead85a387` | T4 × 2 | 15.5 `estimate` | 21.0 | 16.08 `measured` (`session_report.json` `elapsed_h`: A 2.49, B 2.32, C 2.27, D 2.35, E 2.20, F 2.30, G 2.15; weekly quota read with `kaggle quota`: 2.24 → 18.39 h used) | yes, 27 Dec 2026 (owner's written yes in chat) | $0 |
+| 1 (23–29 Dec 2026) | E6-3 | the other seven arms, seeds 1234 and 1235: 14 runs in 7 sessions, pinned at `8d67ce17e24f17b2a819d80a6b53c68ead85a387`; a session is pushed only while at least 3.0 h of the week's Kaggle GPU quota remain (read before each push) | T4 × 2 | ≈ 16 `estimate` | 21.0 | | yes, 28 Dec 2026 (owner's written yes in chat) | $0 |
 
 The requests are in [B0/BATCH_REQUEST.md](B0/BATCH_REQUEST.md) and [E6/BATCH_REQUEST.md](E6/BATCH_REQUEST.md).
 
