@@ -7,7 +7,7 @@ cleaning choices with small proxy models. The recipe for the large model is then
 are marked measured, published or estimate, and the runs behind them are in this repository.
 
 Status: M0–M2 done (E4b decided), M3: E5 first pass done, M4: B0 baseline run on Kaggle T4 (three seeds) and δ fixed; no arm compared yet.
-[Public project board](https://github.com/orgs/daharalabs/projects/2) ·
+[Public project board](https://github.com/orgs/dahara-ai-labs/projects/2) ·
 [Design spec](docs/specs/2026-12-22-bharat-data-atlas-design.md) ·
 [Data licence policy](DATA_LICENSES.md) · [Origins and credits](CREDITS.md)
 
@@ -72,7 +72,7 @@ comes from xLAM. [E4 notes](experiments/E4/NOTES.md) · [decision](experiments/E
 *Fertility is still falling at the largest size tried; no size is marked, because none passes the rule.*
 
 **E4b gave the Arabic and Gurmukhi scripts 1.5× merge budgets at 262,144 (setting S1).** Under its own frozen rule
-([#26](https://github.com/daharalabs/bharat-data-atlas/issues/26)) S1 is adopted: Urdu parity falls from 1.300 to 1.256
+([#26](https://github.com/dahara-ai-labs/bharat-data-atlas/issues/26)) S1 is adopted: Urdu parity falls from 1.300 to 1.256
 and Punjabi from 1.331 to 1.270. It is adopted under #26 only and still does not meet E4's rule: both parities stay
 above 1.25, code newly fails at 2.07% above o200k (limit 2%) and math is 2.66% above. So the size is still a judgement.
 The proxy models use S1 cut to 65,536 tokens. [E4b notes](experiments/E4b/NOTES.md) ·
@@ -148,9 +148,9 @@ languages, and India-first.
 
 | Question | Where it is answered | Status |
 |---|---|---|
-| 1. Data for pretraining, post-training and RL | [E1](experiments/E1/NOTES.md) source atlas; [E6](https://github.com/daharalabs/bharat-data-atlas/issues/7) source value ([B0 baseline](experiments/B0/NOTES.md)); [E9](https://github.com/daharalabs/bharat-data-atlas/issues/10) preferences; [E11](https://github.com/daharalabs/bharat-data-atlas/issues/20) synthetic data | Atlas measured (138 of 141 pairs); B0 baseline run (three seeds) and δ fixed; the rest planned |
-| 2. Cleaning | [E1](experiments/E1/NOTES.md) duplicates and PII; [E5](experiments/E5/NOTES.md) filter bias; [E7](https://github.com/daharalabs/bharat-data-atlas/issues/8) cleaning choices | Audits and filter bias measured; the rest planned |
-| 3. Testing | [E1](experiments/E1/NOTES.md) benchmark overlap; [E8](https://github.com/daharalabs/bharat-data-atlas/issues/9) India Perspective Index; E12 capability scorecard ([spec](docs/specs/2026-12-22-bharat-data-atlas-design.md)) | Overlap measured; the rest planned |
+| 1. Data for pretraining, post-training and RL | [E1](experiments/E1/NOTES.md) source atlas; [E6](https://github.com/dahara-ai-labs/bharat-data-atlas/issues/7) source value ([B0 baseline](experiments/B0/NOTES.md)); [E9](https://github.com/dahara-ai-labs/bharat-data-atlas/issues/10) preferences; [E11](https://github.com/dahara-ai-labs/bharat-data-atlas/issues/20) synthetic data | Atlas measured (138 of 141 pairs); B0 baseline run (three seeds) and δ fixed; the rest planned |
+| 2. Cleaning | [E1](experiments/E1/NOTES.md) duplicates and PII; [E5](experiments/E5/NOTES.md) filter bias; [E7](https://github.com/dahara-ai-labs/bharat-data-atlas/issues/8) cleaning choices | Audits and filter bias measured; the rest planned |
+| 3. Testing | [E1](experiments/E1/NOTES.md) benchmark overlap; [E8](https://github.com/dahara-ai-labs/bharat-data-atlas/issues/9) India Perspective Index; E12 capability scorecard ([spec](docs/specs/2026-12-22-bharat-data-atlas-design.md)) | Overlap measured; the rest planned |
 | 4. Fertility per language and domain, and vocabulary size | [E2](experiments/E2/NOTES.md), [E3](experiments/E3/NOTES.md), [E4](experiments/E4/NOTES.md), [E4b](experiments/E4b/NOTES.md) (targets per language and domain) | Fertility measured; vocabulary size still a judgement (finding 3) |
 
 ## How it works
@@ -174,7 +174,7 @@ The proxy ablations and the recipe are still to come. The method rules:
 
 ## What's next
 
-**The first three Kaggle batches ran on 24 December 2026**, each with the owner's approval ([batch request](experiments/B0/BATCH_REQUEST.md), [budget log](experiments/BUDGET.md), [M4 setup](https://github.com/daharalabs/bharat-data-atlas/issues/36)). Results: [B0 on Kaggle T4](experiments/B0/NOTES.md#b0-on-kaggle-t4-measured).
+**The first three Kaggle batches ran on 24 December 2026**, each with the owner's approval ([batch request](experiments/B0/BATCH_REQUEST.md), [budget log](experiments/BUDGET.md), [M4 setup](https://github.com/dahara-ai-labs/bharat-data-atlas/issues/36)). Results: [B0 on Kaggle T4](experiments/B0/NOTES.md#b0-on-kaggle-t4-measured).
 
 | Batch | What | Ceiling | Used |
 |---|---|---|---|
@@ -186,19 +186,19 @@ The rest of Tier 1 of the [design spec](docs/specs/2026-12-22-bharat-data-atlas-
 planned.
 
 - **Filter bias, the rest:** IndicLID routing, Tanglish and Banglish, and the E15 classifier
-  ([E5](https://github.com/daharalabs/bharat-data-atlas/issues/6) stays open).
+  ([E5](https://github.com/dahara-ai-labs/bharat-data-atlas/issues/6) stays open).
 - **Proxy ablations:** which sources and cleaning choices earn their place?
-  ([E6](https://github.com/daharalabs/bharat-data-atlas/issues/7),
-  [E7](https://github.com/daharalabs/bharat-data-atlas/issues/8))
+  ([E6](https://github.com/dahara-ai-labs/bharat-data-atlas/issues/7),
+  [E7](https://github.com/dahara-ai-labs/bharat-data-atlas/issues/8))
 - **Always-on Indic channel:** the share of each batch that should be Indic (E14).
 - **Two-stage classifier:** model labels, then a cheap scorer and router, checked against hand labels (E15).
-- **Synthetic data** ([E11](https://github.com/daharalabs/bharat-data-atlas/issues/20)), including dialect
+- **Synthetic data** ([E11](https://github.com/dahara-ai-labs/bharat-data-atlas/issues/20)), including dialect
   back-generation for Sylheti, Noakhali and Khas Bangla; Kokborok is reported as metrics only and its data is not
   published here.
 - **India Perspective Index:** a test of India-default against Western-default answers
-  ([E8](https://github.com/daharalabs/bharat-data-atlas/issues/9)).
+  ([E8](https://github.com/dahara-ai-labs/bharat-data-atlas/issues/9)).
 - **Preference sources:** where alignment data for India could come from
-  ([E9](https://github.com/daharalabs/bharat-data-atlas/issues/10)).
+  ([E9](https://github.com/dahara-ai-labs/bharat-data-atlas/issues/10)).
 
 ## Reproduce
 
