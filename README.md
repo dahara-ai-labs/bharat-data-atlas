@@ -257,3 +257,5 @@ This is research first. It began as the Session 3 assignment of the ERA V5 cours
 primary reference and is cited where its ideas are used. People and prior work are credited in [CREDITS.md](CREDITS.md).
 
 To cite the project, use [CITATION.cff](CITATION.cff).
+
+Part of [Dahara AI Labs](https://daharalabs.com), an independent AI research lab. Read about [this project on the lab's site](https://daharalabs.com/work/bharat-data-atlas/).
